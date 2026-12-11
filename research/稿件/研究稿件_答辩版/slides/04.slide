@@ -1,0 +1,45 @@
+<Slide style={{ backgroundColor: '#FFFFFF', padding: '48px' }}>
+  <Box style={{ height: 70, flexDirection: 'column' }}>
+    <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W7', fontSize: 34, fontWeight: 'bold', color: '#124B36' }}>研究设计：双线并行与固定因果链</Text>
+    <Box style={{ width: '100%', height: '1px', background: '#D6E0DB', marginTop: 10 }} />
+  </Box>
+  <Box style={{ height: 200, flexDirection: 'column', gap: 12, marginTop: 6 }}>
+    <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 16 }}>
+      <Box style={{ width: 150, background: '#1F6E4E', borderRadius: 6, padding: '8px 0', alignItems: 'center' }}><Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W7', fontSize: 19, color: '#FFFFFF', fontWeight: 'bold' }}>计算主线</Text></Box>
+      <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W3', fontSize: 20, color: '#1A2420' }}>公共组学：基因组 / 转录组 / 代谢组 / 扰动多组学 → Fig 1–5（本稿全部结果）</Text>
+    </Box>
+    <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 16 }}>
+      <Box style={{ width: 150, background: '#4C9C7A', borderRadius: 6, padding: '8px 0', alignItems: 'center' }}><Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W7', fontSize: 19, color: '#FFFFFF', fontWeight: 'bold' }}>湿实验线</Text></Box>
+      <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W3', fontSize: 20, color: '#1A2420' }}>MPU：5–10 株 × 3 组织 × 2–3 拮抗者；LC-MS/MS + qPCR + 取食/生长表型（4–6 个月）</Text>
+    </Box>
+    <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 16 }}>
+      <Box style={{ width: 150, background: '#E9F3EE', borderRadius: 6, padding: '8px 0', alignItems: 'center', border: '1px solid #1F6E4E' }}><Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W7', fontSize: 19, color: '#124B36', fontWeight: 'bold' }}>三个接口</Text></Box>
+      <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W3', fontSize: 20, color: '#1A2420' }}>化学地图回填 Fig 2 · 共培养 RNA-seq 喂 Fig 3/4 · 15 株基因分型喂 Fig 4 机制验证</Text>
+    </Box>
+  </Box>
+  <Box style={{ height: 250, marginTop: 10, flexDirection: 'row', alignItems: 'center', gap: 8, background: '#F7FAF8', borderRadius: 10, border: '1px solid #D6E0DB', padding: '20px' }}>
+    <Box style={{ flex: 1, background: '#FFFFFF', borderRadius: 8, border: '1px solid #D6E0DB', padding: '18px', height: 150, justifyContent: 'space-between' }}>
+      <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W7', fontSize: 22, color: '#1F6E4E', fontWeight: 'bold' }}>表型</Text>
+      <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W3', fontSize: 17, color: '#4A5A54' }}>组织化学分工</Text>
+      <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W7', fontSize: 19, color: '#124B36' }}>Fig 2</Text>
+    </Box>
+    <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W7', fontSize: 28, color: '#1F6E4E' }}>→</Text>
+    <Box style={{ flex: 1, background: '#FFFFFF', borderRadius: 8, border: '1px solid #D6E0DB', padding: '18px', height: 150, justifyContent: 'space-between' }}>
+      <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W7', fontSize: 22, color: '#1F6E4E', fontWeight: 'bold' }}>差异梯度</Text>
+      <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W3', fontSize: 17, color: '#4A5A54' }}>组织特异表达</Text>
+      <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W7', fontSize: 19, color: '#124B36' }}>Fig 3</Text>
+    </Box>
+    <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W7', fontSize: 28, color: '#1F6E4E' }}>→</Text>
+    <Box style={{ flex: 1, background: '#FFFFFF', borderRadius: 8, border: '1px solid #D6E0DB', padding: '18px', height: 150, justifyContent: 'space-between' }}>
+      <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W7', fontSize: 22, color: '#1F6E4E', fontWeight: 'bold' }}>调控网络</Text>
+      <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W3', fontSize: 17, color: '#4A5A54' }}>模块与跨组学排序</Text>
+      <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W7', fontSize: 19, color: '#124B36' }}>Fig 4</Text>
+    </Box>
+    <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W7', fontSize: 28, color: '#1F6E4E' }}>→</Text>
+    <Box style={{ flex: 1, background: '#E9F3EE', borderRadius: 8, border: '1px solid #1F6E4E', padding: '18px', height: 150, justifyContent: 'space-between' }}>
+      <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W7', fontSize: 22, color: '#124B36', fontWeight: 'bold' }}>机制</Text>
+      <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W3', fontSize: 17, color: '#4A5A54' }}>可证伪命题</Text>
+      <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W7', fontSize: 19, color: '#124B36' }}>Fig 5</Text>
+    </Box>
+  </Box>
+</Slide>

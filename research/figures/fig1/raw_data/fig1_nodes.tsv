@@ -1,0 +1,18 @@
+﻿name	accession_or_source	role	verified
+Genome backbone (Sci Rep 2017)	PRJNA361340	reference genome + gene models	yes
+Genome backbone (DToL)	PRJEB65377	high-quality genome assembly	yes
+Tissue transcriptome MK/DK/FB	SRP109925	tissue expression axis	yes
+Multi-strain comparison transcriptome	PRJNA503307	cross-validation for R2	yes
+ARTP mutant RNA-seq + proteome	GSE165264 / PRJNA693840	perturbation multi-omics	yes
+Public metabolome (positive mode)	MSV000090919	FB/mycelium LC-MS/MS	yes
+Public metabolome (negative mode)	MSV000090920	FB/mycelium LC-MS/MS	yes
+Community claim article	1.pdf (WeChat, 2026-11-19)	problem origin	yes
+13-subject pilot	PMID 33800983 / PMC8004025	evidence audit origin	yes
+87-subject RCT	NCT07405957 / JTS-11-490	evidence audit comparator	yes
+17-strain panel	Foods 2024 Table 2 / PMID 38890878	strain phenotypic resource	yes
+Induction + QTL study	PMID 42632391	H2 genetic evidence (data not public)	yes
+Fungal immune concept	PMID 37213230 / DOI 10.1371/journal.ppat.1006578	framework reference	yes
+Chemical defense review	DOI 10.1371/journal.ppat.1007184	framework reference	yes
+Predator defense model	DOI 10.1038/s41467-019-11377-5	MPU method reference	yes
+Myco-foods review	PMID 42198987 / DOI 10.1080/19490976.2026.2677948	gap statement source	yes
+Library classification	F55716AB (24 items)	literature base	yes

@@ -1,0 +1,37 @@
+﻿# 关键论文清单：猴头菇组织特异性多组学（结构多糖底物 × 化学防御）
+# 来源：两份核查报告引用 + Phase 0 核查新增 ｜ 整理日期：2026-12-09
+# 格式：短名 | 类型 | 标识(DOI/PMID/PMC) | 抓取方式 | 优先级(A=必抓,B=重要,C=补充)
+
+# ── A 组：猴头菇核心（直接支撑选题） ──
+Xie2021_Nutrients      | journal | PMC8004025 / PMID 33800983 | pmc_pdf  | A
+Liu2024_Foods_17strains| journal | PMC11172171 / PMID 38890878 | pmc_pdf  | A
+Chen2017_SciRep_genome | journal | PMC5579188 / DOI 10.1038/s41598-017-10376-0 | pmc_pdf | A
+MicrobiolRes2026_QTL   | journal | DOI 10.1016/j.micres.2026.128690 / PMID 42632391 | doi_oa | A
+Gong2020_FrontMicrobiol | journal | PMC7005679 / DOI 10.3389/fmicb.2019.03129 | pmc_pdf | A
+Shen2015_FBBB_erinacine| journal | PMC5611583 | pmc_pdf | A
+Tissue2025_Hericium    | journal | PMC11969743 | pmc_pdf | A
+
+# ── B 组：化学防御机制与生态学理论 ──
+Uehling2017_PLoS_fungal_immune | journal | DOI 10.1371/journal.ppat.1006578 | plos_pdf | B
+Daskalov2023_iScience_immune   | journal | PMID 37213230 | pmc_pdf | B
+Kunzler2018_PLoS_fungal_defense| journal | DOI 10.1371/journal.ppat.1007184 | plos_pdf | B
+Wang2025_NAR_mycovirus_methyl  | journal | DOI 10.1093/nar/gkaf478 | pmc_or_oup | B
+NatComm2019_aurofusarin_predator | journal | DOI 10.1038/s41467-019-11377-5 | nature_pdf | B
+Tannous2023_mBio_LaeA_community | journal | PMID 37162223 | pmc_pdf | B
+Ma2019_OrgLett_fumihopaside    | journal | DOI 10.1021/acs.orglett.9b00984 | doi_oa | B
+Kwok1992_nematicidal_Pleurotus | journal | PMID 24254904 | europepmc | C
+Premnath2018_BMC_mutacin       | journal | PMC5870221 | pmc_pdf | B
+Yang2021_ActaPharmSinB_yeast   | journal | DOI 10.1016/j.apsb.2021.03.028 | sciencedirect_oa | B
+Hericenone_scoping_review      | journal | PMC13420232 | pmc_pdf | B
+
+# ── C 组：肠道菌群证据与综述 ──
+Keigler2026_GutMicrobes_myco foods | journal | DOI 10.1080/19490976.2026.2677948 | tandfonline_oa | C
+Gonzalez2026_JTranslSci_RCT        | journal | oatext JTS-11-490.pdf | direct_pdf | B
+Xie2021_ctx_supplement            | note | PMC8004025 补充材料 | pmc_supp | C
+EdibleFungi_gut_review            | journal | PMC10358859 | pmc_pdf | C
+Mycomeat_Cochrane                 | trial | Cochrane CENTRAL CN-02517126 | direct_page | C
+
+# ── D 组：方法学/工具/预印本 ──
+MV2026_preprint                   | preprint | Research Square rs-8698276 | direct_pdf | C
+CRISPR_edible_fungi_review        | journal | J Fungi 2025;11:310 (MDPI) | mdpi_pdf | C
+Khatib2025_Metabolomics_MassIVE   | journal | PMC12031845 | pmc_pdf | B

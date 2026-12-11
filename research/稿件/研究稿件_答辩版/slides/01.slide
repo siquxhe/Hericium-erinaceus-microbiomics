@@ -1,0 +1,17 @@
+<Slide style={{ backgroundColor: '#FFFFFF', padding: '0px' }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: '1280px', height: '18px', background: '#1F6E4E' }} />
+  <Box style={{ position: 'absolute', top: '96px', left: '72px', width: '1136px', height: '500px', flexDirection: 'column', justifyContent: 'center' }}>
+    <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W3', fontSize: 22, color: '#4C9C7A', letterSpacing: 2, marginBottom: 26 }}>MULTI-OMICS ATLAS · RESEARCH DEFENSE</Text>
+    <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W7', fontSize: 62, fontWeight: 'bold', color: '#124B36', lineHeight: 1.18, marginBottom: 22 }}>猴头菇组织特异性多组学图谱</Text>
+    <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W3', fontSize: 30, color: '#1F6E4E', marginBottom: 34 }}>结构多糖底物 × 次生代谢化学防御</Text>
+    <Box style={{ width: '220px', height: '4px', background: '#1F6E4E', marginBottom: 34 }} />
+    <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W3', fontSize: 24, color: '#4A5A54', lineHeight: 1.7 }}>
+      从科普叙事的证据落差出发，把"有没有用"改写为<br />
+      防御如何在组织间分配、被谁诱导、代价是什么、对群落有何影响
+    </Text>
+  </Box>
+  <Box style={{ position: 'absolute', bottom: '52px', left: '72px', width: '1136px', flexDirection: 'row', justifyContent: 'space-between' }}>
+    <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W3', fontSize: 17, color: '#8B9C96' }}>课题组 · 多组学研究</Text>
+    <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W3', fontSize: 17, color: '#8B9C96' }}>2026-12-11</Text>
+  </Box>
+</Slide>

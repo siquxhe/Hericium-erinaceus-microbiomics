@@ -1,0 +1,32 @@
+gene_id	symbol	pathway	module	log2FC_HEC_HEA	padj	module_r_yield	protein_ratio_HEC	score	evidence
+A9274	ADH3	carbohydrate metabolism	M1	1.5878	0.0000	0.9669	1.3230	1.9391	RNA_DE;protein_concordant;module_high_corr
+A1136	PDC1	carbohydrate metabolism	M3	1.4116	0.0000	0.6946	1.3789	1.4440	RNA_DE;protein_concordant
+A1345	ACS2	acetyl-CoA/fatty acid	M2	-0.9482	0.0000	-0.9798	0.7228	1.3974	RNA_DE;protein_concordant;module_high_corr
+A7080	ERG4	ergosterol/sterol	M2	-0.9097	0.0000	-0.9798	0.7915	1.2287	RNA_DE;protein_concordant;module_high_corr
+A6232	MAE1	carbohydrate metabolism	M3	1.1500	0.0000	0.6946	1.2906	1.1669	RNA_DE;protein_concordant
+A9730	TPS2	carbohydrate metabolism	M3	1.0658	0.0000	0.6946	1.2712	1.0865	RNA_DE;protein_concordant
+A4079	ERG5	ergosterol/sterol	M1	0.4289	0.0089	0.9669	1.2451	0.7310	RNA_DE;protein_concordant;module_high_corr
+A0180	HXT13	carbohydrate metabolism	M6	-0.0363	0.8990	0.3845	0.6167	0.7113	protein_concordant
+A7314	POX1	acetyl-CoA/fatty acid	M5	-0.7943	0.0000	-0.5387	0.8317	0.6938	RNA_DE;protein_concordant
+A0392	ERG24	ergosterol/sterol	M1	0.6193	0.0000	0.9669	0.7548	0.5988	RNA_DE;protein_discordant;module_high_corr
+A0476	ERG6	ergosterol/sterol	NA	-0.4435	0.0000	0.0000	0.6660	0.5864	RNA_DE;protein_concordant
+A7155	ERG24	ergosterol/sterol	M5	-0.3260	0.0024	-0.5387	0.7548	0.5815	RNA_DE;protein_concordant
+A4292	ERG1	ergosterol/sterol	M7	0.2750	0.3999	0.5764	1.3273	0.5670	protein_concordant
+A9234	ERG5	ergosterol/sterol	M3	0.3373	0.0000	0.6946	1.2451	0.5505	RNA_DE;protein_concordant
+A1697	TPK2	RAS-cAMP-PKA	M8	0.0752	0.2219	-0.2196	1.4210	0.5234	protein_concordant
+A9555	ERG11	ergosterol/sterol	M5	-0.2157	0.0000	-0.5387	0.8068	0.4259	RNA_DE;protein_concordant
+A5480	ERG24	ergosterol/sterol	NA	-0.1639	0.0442	0.0000	0.7548	0.4058	RNA_DE;protein_concordant
+A3580	ADH3	carbohydrate metabolism	NA	0.3970	0.0000	0.0000	1.3230	0.4038	RNA_DE;protein_concordant
+A8906	PGK1	carbohydrate metabolism	NA	0.2179	0.0001	0.0000	1.2711	0.3461	RNA_DE;protein_concordant
+A9236	ERG11	ergosterol/sterol	M3	0.4562	0.0000	0.6946	0.8068	0.3169	RNA_DE;protein_discordant
+A5260	PCK1	carbohydrate metabolism	NA	0.4060	0.0000	0.0000	1.2398	0.3101	RNA_DE;protein_concordant
+A2898	ADH2	carbohydrate metabolism	NA	-0.4483	0.0000	0.0000	0.8151	0.2950	RNA_DE;protein_concordant
+A0648	GAL10	carbohydrate metabolism	NA	0.1855	0.3648	0.0000	1.2088	0.2736	protein_concordant
+A7556	ERG5	ergosterol/sterol	M5	-0.4829	0.0000	-0.5387	1.2451	0.2601	RNA_DE;protein_discordant
+A6180	GAL10	carbohydrate metabolism	M8	-0.0235	0.5682	-0.2196	1.2088	0.0052	protein_discordant
+A7694	HMG2	ergosterol/sterol	NA	-0.0266	0.8315	0.0000	1.2363	0.0000	protein_discordant
+A7005	ERG11	ergosterol/sterol	NA	0.1708	0.3832	0.0000	0.8068	0.0000	protein_discordant
+A8525	ADH1	carbohydrate metabolism	NA	0.2221	0.0146	0.0000	0.7864	0.0000	RNA_DE;protein_discordant
+A0224	RAS1	RAS-cAMP-PKA	NA	0.0928	0.1969	0.0000		0.0000	
+A0160	CDC55	RAS-cAMP-PKA	NA	-0.4164	0.0001	0.0000		0.0000	RNA_DE
+A0338	ACC1	acetyl-CoA/fatty acid	NA	-0.1599	0.3035	0.0000		0.0000	

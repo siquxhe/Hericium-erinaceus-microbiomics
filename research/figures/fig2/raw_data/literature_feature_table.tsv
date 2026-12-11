@@ -1,0 +1,10 @@
+﻿family	tissue	annotated_count	annotation_tool	omsW_response	evidence_line	source
+Hericenone derivatives/analogs	fruiting_body	5	DEREPLICATOR+	upregulated with increasing OMSW	603-607	Khatib 2025 PMID ? / DOI 10.1007/s11306-025-02257-9
+Hericenone derivatives/analogs	fruiting_body	9	SNAP-MS	upregulated with increasing OMSW	603-607	Khatib 2025 DOI 10.1007/s11306-025-02257-9
+Hericenone J analogs (m/z 317.1745)	fruiting_body	NA	SNAP-MS	most nodes upregulated with OMSW	610-614	Khatib 2025 DOI 10.1007/s11306-025-02257-9
+Hericenone C/D/E	fruiting_body	3	1H-NMR (fraction 2)	NA	713-715	Khatib 2025 DOI 10.1007/s11306-025-02257-9
+Hericenone A	fruiting_body	1	1H-NMR (fraction 3)	NA	720-725	Khatib 2025 DOI 10.1007/s11306-025-02257-9
+Erinacerins and analogs	mycelium (SMS)	NA	DEREPLICATOR+ + SNAP-MS	some nodes increased with OMSW	634-647	Khatib 2025 DOI 10.1007/s11306-025-02257-9
+Enniatin derivatives/analogs	fruiting_body	NA	SNAP-MS	decreased at high OMSW	649-652, 738-745	Khatib 2025 DOI 10.1007/s11306-025-02257-9
+# NOTE: quantitative fold-changes are NOT reported in extractable text; figure shows categorical distribution and direction of OMSW response only.
+# B panel of Fig 2 is labelled "adapted from Khatib et al. 2025" - no de novo computation, no fabricated values.

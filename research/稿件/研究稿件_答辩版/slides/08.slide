@@ -1,0 +1,19 @@
+<Slide style={{ backgroundColor: '#FFFFFF', padding: '48px' }}>
+  <Box style={{ height: 66, flexDirection: 'column' }}>
+    <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W7', fontSize: 32, fontWeight: 'bold', color: '#124B36' }}>Fig 4 · 调控网络与跨组学排序（真实计算）</Text>
+    <Box style={{ width: '100%', height: '1px', background: '#D6E0DB', marginTop: 8 }} />
+  </Box>
+  <Box style={{ height: 430, marginTop: 8, background: '#F7FAF8', border: '1px solid #D6E0DB', borderRadius: 8, padding: '12px', alignItems: 'center', justifyContent: 'center' }}>
+    <Image src="assets/fig4_network.png" style={{ width: '100%', height: '100%', objectFit: 'contain' }} />
+  </Box>
+  <Box style={{ flexDirection: 'row', gap: 20, height: 96, marginTop: 8 }}>
+    <Box style={{ width: 300, background: '#E9F3EE', borderRadius: 8, padding: '8px 16px', flexDirection: 'column', justifyContent: 'center' }}>
+      <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W7', fontSize: 27, fontWeight: 'bold', color: '#124B36' }}>+0.967 / −0.980</Text>
+      <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W3', fontSize: 15, color: '#4A5A54' }}>M1/M2 模块与产量关联（置换 p&lt;0.001）</Text>
+    </Box>
+    <Box style={{ flex: 1, borderLeft: '4px solid #1F6E4E', paddingLeft: 16, justifyContent: 'center' }}>
+      <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W7', fontSize: 20, color: '#1F6E4E', fontWeight: 'bold' }}>ADH3 / PDC1 / ACS2 / ERG4 三重收敛</Text>
+      <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W3', fontSize: 17, color: '#4A5A54' }}>转录 + 蛋白 + 模块；独立复现 Gong 2021 结论。n=9 → 简化版 WGCNA（k-means + 置换）</Text>
+    </Box>
+  </Box>
+</Slide>

@@ -1,0 +1,151 @@
+source	target	r	pathway
+A4292	A7080	-0.3019	ergosterol/sterol
+A4292	A4079	0.1293	ergosterol/sterol
+A4292	A7556	-0.7726	ergosterol/sterol
+A4292	A9234	0.7294	ergosterol/sterol
+A4292	A0476	-0.5507	ergosterol/sterol
+A4292	A7005	0.2525	ergosterol/sterol
+A4292	A9236	0.7810	ergosterol/sterol
+A4292	A9555	-0.7316	ergosterol/sterol
+A4292	A0392	0.1152	ergosterol/sterol
+A4292	A5480	-0.7591	ergosterol/sterol
+A4292	A7155	-0.6367	ergosterol/sterol
+A4292	A7694	0.4868	ergosterol/sterol
+A7080	A4079	-0.8337	ergosterol/sterol
+A7080	A7556	0.4937	ergosterol/sterol
+A7080	A9234	-0.4903	ergosterol/sterol
+A7080	A0476	0.9468	ergosterol/sterol
+A7080	A7005	-0.2999	ergosterol/sterol
+A7080	A9236	-0.4558	ergosterol/sterol
+A7080	A9555	0.0399	ergosterol/sterol
+A7080	A0392	-0.9020	ergosterol/sterol
+A7080	A5480	0.5912	ergosterol/sterol
+A7080	A7155	0.2434	ergosterol/sterol
+A7080	A7694	0.1905	ergosterol/sterol
+A4079	A7556	-0.5649	ergosterol/sterol
+A4079	A9234	0.6094	ergosterol/sterol
+A4079	A0476	-0.7968	ergosterol/sterol
+A4079	A7005	0.6281	ergosterol/sterol
+A4079	A9236	0.5703	ergosterol/sterol
+A4079	A9555	-0.2499	ergosterol/sterol
+A4079	A0392	0.9271	ergosterol/sterol
+A4079	A5480	-0.4330	ergosterol/sterol
+A4079	A7155	-0.4712	ergosterol/sterol
+A4079	A7694	0.1720	ergosterol/sterol
+A7556	A9234	-0.9891	ergosterol/sterol
+A7556	A0476	0.7275	ergosterol/sterol
+A7556	A7005	-0.6065	ergosterol/sterol
+A7556	A9236	-0.9804	ergosterol/sterol
+A7556	A9555	0.8668	ergosterol/sterol
+A7556	A0392	-0.5481	ergosterol/sterol
+A7556	A5480	0.7102	ergosterol/sterol
+A7556	A7155	0.9302	ergosterol/sterol
+A7556	A7694	-0.5861	ergosterol/sterol
+A9234	A0476	-0.7151	ergosterol/sterol
+A9234	A7005	0.6590	ergosterol/sterol
+A9234	A9236	0.9920	ergosterol/sterol
+A9234	A9555	-0.8806	ergosterol/sterol
+A9234	A0392	0.5544	ergosterol/sterol
+A9234	A5480	-0.6630	ergosterol/sterol
+A9234	A7155	-0.9477	ergosterol/sterol
+A9234	A7694	0.6428	ergosterol/sterol
+A0476	A7005	-0.3806	ergosterol/sterol
+A0476	A9236	-0.6925	ergosterol/sterol
+A0476	A9555	0.3235	ergosterol/sterol
+A0476	A0392	-0.8585	ergosterol/sterol
+A0476	A5480	0.7338	ergosterol/sterol
+A0476	A7155	0.5013	ergosterol/sterol
+A0476	A7694	-0.0219	ergosterol/sterol
+A7005	A9236	0.6622	ergosterol/sterol
+A7005	A9555	-0.5669	ergosterol/sterol
+A7005	A0392	0.4847	ergosterol/sterol
+A7005	A5480	-0.4323	ergosterol/sterol
+A7005	A7155	-0.5966	ergosterol/sterol
+A7005	A7694	0.5863	ergosterol/sterol
+A9236	A9555	-0.8996	ergosterol/sterol
+A9236	A0392	0.4948	ergosterol/sterol
+A9236	A5480	-0.6848	ergosterol/sterol
+A9236	A7155	-0.9413	ergosterol/sterol
+A9236	A7694	0.6813	ergosterol/sterol
+A9555	A0392	-0.1260	ergosterol/sterol
+A9555	A5480	0.4561	ergosterol/sterol
+A9555	A7155	0.9419	ergosterol/sterol
+A9555	A7694	-0.8757	ergosterol/sterol
+A0392	A5480	-0.4356	ergosterol/sterol
+A0392	A7155	-0.3787	ergosterol/sterol
+A0392	A7694	-0.0989	ergosterol/sterol
+A5480	A7155	0.5059	ergosterol/sterol
+A5480	A7694	-0.2176	ergosterol/sterol
+A7155	A7694	-0.7581	ergosterol/sterol
+A1136	A5260	0.7742	carbohydrate metabolism
+A1136	A8906	0.9070	carbohydrate metabolism
+A1136	A8525	0.4647	carbohydrate metabolism
+A1136	A2898	-0.9115	carbohydrate metabolism
+A1136	A3580	0.6716	carbohydrate metabolism
+A1136	A9274	0.9651	carbohydrate metabolism
+A1136	A9730	0.9611	carbohydrate metabolism
+A1136	A0648	0.6658	carbohydrate metabolism
+A1136	A6180	0.5090	carbohydrate metabolism
+A1136	A0180	-0.5691	carbohydrate metabolism
+A1136	A6232	0.9910	carbohydrate metabolism
+A5260	A8906	0.4786	carbohydrate metabolism
+A5260	A8525	0.5644	carbohydrate metabolism
+A5260	A2898	-0.8701	carbohydrate metabolism
+A5260	A3580	0.9456	carbohydrate metabolism
+A5260	A9274	0.8693	carbohydrate metabolism
+A5260	A9730	0.8168	carbohydrate metabolism
+A5260	A0648	0.4463	carbohydrate metabolism
+A5260	A6180	-0.1047	carbohydrate metabolism
+A5260	A0180	0.0337	carbohydrate metabolism
+A5260	A6232	0.7591	carbohydrate metabolism
+A8906	A8525	0.3019	carbohydrate metabolism
+A8906	A2898	-0.7687	carbohydrate metabolism
+A8906	A3580	0.3319	carbohydrate metabolism
+A8906	A9274	0.7840	carbohydrate metabolism
+A8906	A9730	0.7930	carbohydrate metabolism
+A8906	A0648	0.5207	carbohydrate metabolism
+A8906	A6180	0.7639	carbohydrate metabolism
+A8906	A0180	-0.8292	carbohydrate metabolism
+A8906	A6232	0.8904	carbohydrate metabolism
+A8525	A2898	-0.6043	carbohydrate metabolism
+A8525	A3580	0.6089	carbohydrate metabolism
+A8525	A9274	0.5891	carbohydrate metabolism
+A8525	A9730	0.5882	carbohydrate metabolism
+A8525	A0648	0.0168	carbohydrate metabolism
+A8525	A6180	-0.1775	carbohydrate metabolism
+A8525	A0180	0.1663	carbohydrate metabolism
+A8525	A6232	0.4486	carbohydrate metabolism
+A2898	A3580	-0.7604	carbohydrate metabolism
+A2898	A9274	-0.9437	carbohydrate metabolism
+A2898	A9730	-0.9178	carbohydrate metabolism
+A2898	A0648	-0.3669	carbohydrate metabolism
+A2898	A6180	-0.1931	carbohydrate metabolism
+A2898	A0180	0.3015	carbohydrate metabolism
+A2898	A6232	-0.8752	carbohydrate metabolism
+A3580	A9274	0.8100	carbohydrate metabolism
+A3580	A9730	0.7729	carbohydrate metabolism
+A3580	A0648	0.4290	carbohydrate metabolism
+A3580	A6180	-0.2114	carbohydrate metabolism
+A3580	A0180	0.1629	carbohydrate metabolism
+A3580	A6232	0.6858	carbohydrate metabolism
+A9274	A9730	0.9933	carbohydrate metabolism
+A9274	A0648	0.6226	carbohydrate metabolism
+A9274	A6180	0.2962	carbohydrate metabolism
+A9274	A0180	-0.3565	carbohydrate metabolism
+A9274	A6232	0.9629	carbohydrate metabolism
+A9730	A0648	0.6489	carbohydrate metabolism
+A9730	A6180	0.3450	carbohydrate metabolism
+A9730	A0180	-0.3946	carbohydrate metabolism
+A9730	A6232	0.9659	carbohydrate metabolism
+A0648	A6180	0.5244	carbohydrate metabolism
+A0648	A0180	-0.4594	carbohydrate metabolism
+A0648	A6232	0.7169	carbohydrate metabolism
+A6180	A0180	-0.9809	carbohydrate metabolism
+A6180	A6232	0.5295	carbohydrate metabolism
+A0180	A6232	-0.5754	carbohydrate metabolism
+A0224	A0160	-0.3540	RAS-cAMP-PKA
+A0224	A1697	0.3311	RAS-cAMP-PKA
+A0160	A1697	-0.1692	RAS-cAMP-PKA
+A0338	A1345	0.2955	acetyl-CoA/fatty acid
+A0338	A7314	0.0359	acetyl-CoA/fatty acid
+A1345	A7314	0.9527	acetyl-CoA/fatty acid

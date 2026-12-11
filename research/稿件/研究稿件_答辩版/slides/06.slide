@@ -1,0 +1,19 @@
+<Slide style={{ backgroundColor: '#FFFFFF', padding: '48px' }}>
+  <Box style={{ height: 66, flexDirection: 'column' }}>
+    <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W7', fontSize: 32, fontWeight: 'bold', color: '#124B36' }}>Fig 2 · 组织化学表型分工</Text>
+    <Box style={{ width: '100%', height: '1px', background: '#D6E0DB', marginTop: 8 }} />
+  </Box>
+  <Box style={{ height: 430, marginTop: 8, background: '#F7FAF8', border: '1px solid #D6E0DB', borderRadius: 8, padding: '12px', alignItems: 'center', justifyContent: 'center' }}>
+    <Image src="assets/fig2_chemotype.png" style={{ width: '100%', height: '100%', objectFit: 'contain' }} />
+  </Box>
+  <Box style={{ flexDirection: 'row', gap: 20, height: 96, marginTop: 8 }}>
+    <Box style={{ flex: 1, borderLeft: '4px solid #1F6E4E', paddingLeft: 16, justifyContent: 'center' }}>
+      <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W7', fontSize: 20, color: '#1F6E4E', fontWeight: 'bold' }}>A 底物 · B 代谢物家族</Text>
+      <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W3', fontSize: 17, color: '#4A5A54' }}>子实体结构多糖高；hericenone 家族 FB 特异、erinacerin 富集菌丝体</Text>
+    </Box>
+    <Box style={{ flex: 1, borderLeft: '4px solid #4C9C7A', paddingLeft: 16, justifyContent: 'center' }}>
+      <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W7', fontSize: 20, color: '#1F6E4E', fontWeight: 'bold' }}>C 最优防御 2×2</Text>
+      <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W3', fontSize: 17, color: '#4A5A54' }}>组成型/诱导型 × 组织；未核实百分比全部排除，GNPS 不可得已标注</Text>
+    </Box>
+  </Box>
+</Slide>

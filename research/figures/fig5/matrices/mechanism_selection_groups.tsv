@@ -1,0 +1,3 @@
+group	n	mean_log2FC	n_up	note
+carbohydrate metabolism	12	0.5113	9	G6P / polysaccharide precursor supply
+sterol + acetyl-CoA	16	-0.1365	6	MVA branch → ergosterol; competes for acetyl-CoA/GGPP

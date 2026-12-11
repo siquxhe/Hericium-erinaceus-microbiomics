@@ -1,0 +1,49 @@
+﻿# Chen et al. 2017, Scientific Reports 7:10151, DOI 10.1038/s41598-017-10376-0
+# FPKM = mean of three biological replicates. Transcribed from Tables 2-5 (page images).
+# MK = monokaryotic mycelium; DK = dikaryotic mycelium; FB = fruiting body
+# source_table values are as printed in the paper; log2 ratios are the paper's own columns
+# NOTE: Her1A2031 FB value printed 663.37 but log2 MK/FB=1.95 implies ~1160; kept as printed (zero fabrication)
+category	gene_id	function	scaffold	MK_fpkm	DK_fpkm	FB_fpkm	log2_MK_FB	log2_DK_MK	log2_DK_FB	source_table
+Terpenoid_backbone	Her1A6314	3-hydroxy-3-methylglutaryl-coenzyme A reductase	Scaffold45	65.97	37.93	43.62	-0.23	-0.64	-0.85	Table2
+Terpenoid_backbone	Her1A4929	Acetyl-CoA acetyltransferase B	Scaffold32	676.1	585.28	2723.9	-2.84	-0.06	-2.87	Table2
+Terpenoid_backbone	Her1A4058	Farnesyl pyrophosphate synthase	Scaffold27	91.67	52.39	39.92	0.37	-0.64	-0.25	Table2
+Terpenoid_backbone	Her1A4642	Farnesyl pyrophosphate synthase	Scaffold30	115.22	145.2	17.63	1.88	0.49	2.39	Table2
+Terpenoid_backbone	Her1A5912	Geranylgeranyl pyrophosphate synthase	Scaffold40	13.03	6.18	11.17	-0.61	-0.92	-1.51	Table2
+Terpenoid_backbone	Her1A0600	Phosphomevalonate kinase	Scaffold11	76.96	77.17	94.49	-1.13	0.16	-0.95	Table2
+Terpenoid_backbone	Her1A3732	Diphosphomevalonate decarboxylase	Scaffold25	122.35	135.63	239.18	-1.79	0.3	-1.47	Table2
+Terpenoid_backbone	Her1A7568	Hydroxymethylglutaryl-CoA synthase	Scaffold5	333.06	115.28	146.04	0.36	-1.36	-0.98	Table2
+Terpenoid_backbone	Her1A0334	Hydroxymethylglutaryl-CoA synthase	Scaffold10	24.21	12.72	5.76	1.24	-0.77	0.49	Table2
+Terpenoid_backbone	Her1A2461	Isopentenyl-diphosphate delta-isomerase	Scaffold1	128.05	136.27	127	-0.82	0.24	-0.55	Table2
+Terpenoid_backbone	Her1A6774	Probable hexaprenyl pyrophosphate synthase	Scaffold4	25.63	16.69	26.69	-0.89	-0.46	-1.32	Table2
+Terpenoid_backbone	Her1A2677	Dehydrodolichyl diphosphate synthase	Scaffold1	123.05	73.59	9.95	2.8	-0.58	2.25	Table2
+Diterpenoid	Her1A5907	Pyranose dehydrogenase	Scaffold40	8.03	3.85	7.71	-0.77	-0.91	0.14	Table3
+Diterpenoid	Her1A5908	Cytochrome P450 64	Scaffold40	24.94	14.55	210.6	-3.91	-0.64	-4.53	Table3
+Diterpenoid	Her1A5909	NAD-P-binding protein	Scaffold40	205.85	91.94	117.41	-0.02	-1.01	-1.01	Table3
+Diterpenoid	Her1A5910	Cytochrome P450 64	Scaffold40	20.45	6.2	103.93	-3.17	-1.58	-4.73	Table3
+Diterpenoid	Her1A5911	Multidrug resistance protein	Scaffold40	358.57	82.34	205.96	-0.03	-1.97	-1.98	Table3
+Diterpenoid	Her1A5912	Geranylgeranyl pyrophosphate synthase	Scaffold40	13.03	6.18	11.17	-0.61	-0.92	-1.51	Table3
+Diterpenoid	Her1A5913	Digerylgeranylglyceryl phosphate synthase	Scaffold40	6.36	4.06	6.65	-0.9	-0.5	-1.38	Table3
+Diterpenoid	Her1A5914	Digerylgeranylglyceryl phosphate synthase	Scaffold40	28.99	14.84	14.85	0.14	-0.83	-0.67	Table3
+Diterpenoid	Her1A5915	L-2,3-butanediol dehydrogenase	Scaffold40	96.76	15.21	7.48	2.87	-2.54	0.34	Table3
+Diterpenoid	Her1A5916	Cytochrome p450	Scaffold40	50.36	19.04	20.92	0.44	-1.26	-0.8	Table3
+Diterpenoid	Her1A5917	UDP-glycosyltransferase/glycogen phosphorylase	Scaffold40	29.09	8.59	21.26	-0.38	-1.62	-1.98	Table3
+Sesquiterpenoid	Her1A9103	Linoleate 10R-lipoxygenase	Scaffold7	9.22	3.09	0.97	2.41	-1.43	1.01	Table4
+Sesquiterpenoid	Her1A9064	Linoleate 10R-lipoxygenase	Scaffold7	10.88	5.8	1.3	2.23	-0.76	1.49	Table4
+Sesquiterpenoid	Her1A2936	Linoleate 10R-lipoxygenase	Scaffold20	4.89	2.89	5.84	-1.09	-0.61	-1.68	Table4
+Sesquiterpenoid	Her1A2852	Alpha-muurolene synthase	Scaffold20	11.46	10.55	2.99	1.1	0.04	1.17	Table4
+Sesquiterpenoid	Her1A9444	Alpha-muurolene synthase	Scaffold8	1.67	2	3.69	-1.97	0.43	-1.53	Table4
+Sesquiterpenoid	Her1A4000	Trichodiene synthase	Scaffold27	0.53	0.24	0.34	-0.19	-0.98	-1.15	Table4
+Sesquiterpenoid	Her1A3999	Trichodiene synthase	Scaffold27	0.77	0.41	0.27	0.68	-0.78	-0.08	Table4
+Polyketide_cluster	Her1A2021	L-2,4-diaminobutyrate decarboxylase	Scaffold18	36.98	31.48	64.1	-1.63	-0.08	-1.68	Table5
+Polyketide_cluster	Her1A2022	GTPase-activating protein	Scaffold18	123.44	214.13	83.61	-0.27	0.95	0.7	Table5
+Polyketide_cluster	Her1A2023	Hypothetical protein	Scaffold18	91.84	69.19	42.92	0.26	-0.25	0.03	Table5
+Polyketide_cluster	Her1A2024	Maintenance of ploidy protein	Scaffold18	87.16	102.66	81.08	-0.73	0.39	-0.31	Table5
+Polyketide_cluster	Her1A2025	Zinc finger protein klf1	Scaffold18	46.9	28.65	62.27	-1.24	-0.55	-1.77	Table5
+Polyketide_cluster	Her1A2026	acetyl-CoA synthetase-like protein NRPS-like enzyme	Scaffold18	55.97	37.7	62.26	-0.98	-0.43	-1.4	Table5
+Polyketide_cluster	Her1A2027	Hypothetical protein	Scaffold18	164.47	103.08	82.82	0.17	-0.54	-0.36	Table5
+Polyketide_cluster	Her1A2028	Polyketide synthase	Scaffold18	101.96	74.44	346.98	-2.6	-0.3	-2.88	Table5
+Polyketide_cluster	Her1A2029	MFS general substrate transporter	Scaffold18	226.78	97.95	52.32	1.29	-1.07	0.24	Table5
+Polyketide_cluster	Her1A2030	N-acyl homoserine lactonase	Scaffold18	6.81	11.46	13.28	-1.8	0.89	-0.89	Table5
+Polyketide_cluster	Her1A2031	NAD(P)-binding protein	Scaffold18	4535.94	2071.28	663.37	1.95	-1	0.96	Table5
+Polyketide_cluster	Her1A2032	Phenol 2-monooxygenase	Scaffold18	95.87	75.7	111.2	-1.05	-0.21	-1.23	Table5
+Polyketide_cluster	Her1A2033	L-aminoadipate-semialdehyde dehydrogenase	Scaffold18	48.49	21.85	15.73	0.8	-1.01	-0.2	Table5

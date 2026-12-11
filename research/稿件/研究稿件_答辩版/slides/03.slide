@@ -1,0 +1,33 @@
+<Slide style={{ backgroundColor: '#FFFFFF', padding: '48px' }}>
+  <Box style={{ height: 70, flexDirection: 'column', justifyContent: 'flex-start' }}>
+    <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W7', fontSize: 34, fontWeight: 'bold', color: '#124B36' }}>01 · 缘起：从科普叙事到科学问题</Text>
+    <Box style={{ width: '100%', height: '1px', background: '#D6E0DB', marginTop: 10 }} />
+  </Box>
+  <Box style={{ flexDirection: 'row', gap: 28, height: 470, marginTop: 10 }}>
+    <Box style={{ flex: 1, background: '#F7FAF8', border: '1px solid #D6E0DB', borderRadius: 10, padding: '22px', flexDirection: 'column' }}>
+      <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W7', fontSize: 25, color: '#1F6E4E', fontWeight: 'bold', marginBottom: 14 }}>科普文的六类偏差</Text>
+      <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W3', fontSize: 21, color: '#1A2420', lineHeight: 1.55 }}>
+        一篇真实发表的 13 人试点（Xie 2021, PMID 33800983）被表述为"吃 7 天改善菌群"：隐去无对照设计、隐去洗脱期多样性仍上升、拟杆菌方向写反、把相关写成因果、用 α 多样性替代健康终点、对 n=13 轻描淡写。
+      </Text>
+      <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W3', fontSize: 18, color: '#6B7C74', lineHeight: 1.5, marginTop: 12 }}>领域自身也点名空白：myco-foods 综述统计人体试验仅 4 项。</Text>
+      <Box style={{ marginTop: 'auto', paddingTop: 12, borderTop: '1px solid #D6E0DB' }}>
+        <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W3', fontSize: 18, color: '#6B7C74' }}>来源：科普文缘起核查 · PMID 33800983 · PMID 42198987</Text>
+      </Box>
+    </Box>
+    <Box style={{ flex: 1, background: '#FFFFFF', border: '1px solid #D6E0DB', borderRadius: 10, padding: '22px', flexDirection: 'column' }}>
+      <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W7', fontSize: 25, color: '#1F6E4E', fontWeight: 'bold', marginBottom: 14 }}>转化为生活史问题</Text>
+      <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W3', fontSize: 21, color: '#1A2420', lineHeight: 1.6 }}>
+        科普叙事 → 证据核查 → 归因拆解 → 变量重构 → 生活史问题 → 三个可证伪命题。
+      </Text>
+      <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W3', fontSize: 21, color: '#1A2420', lineHeight: 1.6, marginTop: 14 }}>
+        核心改写：从"猴头菇有没有用"（定义问题，容易陷入名词争论）改为"防御如何在组织间分配、被谁诱导、代价是什么、对群落有什么影响"。
+      </Text>
+      <Box style={{ marginTop: 'auto', background: '#E9F3EE', borderRadius: 8, padding: '14px' }}>
+        <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W7', fontSize: 20, color: '#124B36', fontWeight: 'bold' }}>每个词都可测量、可证伪，并能接上最优防御理论。</Text>
+      </Box>
+    </Box>
+  </Box>
+  <Box style={{ height: 56, marginTop: 8, background: '#1F6E4E', borderRadius: 8, justifyContent: 'center', padding: '0 20px' }}>
+    <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W7', fontSize: 21, color: '#FFFFFF', fontWeight: 'bold' }}>研究气质：先核查、再归因、最后才谈机制——这一纪律贯穿五张图。</Text>
+  </Box>
+</Slide>

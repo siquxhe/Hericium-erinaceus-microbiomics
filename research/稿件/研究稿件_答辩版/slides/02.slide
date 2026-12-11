@@ -1,0 +1,49 @@
+<Slide style={{ backgroundColor: '#F7FAF8', padding: '48px' }}>
+  <Box style={{ flexDirection: 'row', height: '100%', gap: '40px' }}>
+    <Box style={{ width: '300px', background: '#124B36', borderRadius: 12, padding: '36px', flexDirection: 'column', justifyContent: 'space-between' }}>
+      <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W7', fontSize: 42, fontWeight: 'bold', color: '#FFFFFF', lineHeight: 1.25 }}>目录</Text>
+      <Box>
+        <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W3', fontSize: 19, color: '#E9F3EE', lineHeight: 1.6 }}>CONTENTS</Text>
+        <Box style={{ width: '80px', height: '3px', background: '#4C9C7A', marginTop: 16 }} />
+      </Box>
+      <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W3', fontSize: 16, color: '#A8C4B5' }}>五张图 · 一条因果链</Text>
+    </Box>
+    <Box style={{ flex: 1, flexDirection: 'column', justifyContent: 'space-between', padding: '8px 0' }}>
+      <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 24, height: 96, borderBottom: '1px solid #D6E0DB' }}>
+        <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W7', fontSize: 40, fontWeight: 'bold', color: '#1F6E4E', width: 80 }}>01</Text>
+        <Box style={{ flex: 1 }}>
+          <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W7', fontSize: 27, color: '#1A2420', marginBottom: 6 }}>缘起与问题</Text>
+          <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W3', fontSize: 19, color: '#6B7C74' }}>从科普叙事的证据落差，到可证伪的生活史问题</Text>
+        </Box>
+      </Box>
+      <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 24, height: 96, borderBottom: '1px solid #D6E0DB' }}>
+        <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W7', fontSize: 40, fontWeight: 'bold', color: '#1F6E4E', width: 80 }}>02</Text>
+        <Box style={{ flex: 1 }}>
+          <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W7', fontSize: 27, color: '#1A2420', marginBottom: 6 }}>组织化学分工</Text>
+          <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W3', fontSize: 19, color: '#6B7C74' }}>底物与次生代谢物在菌丝体和子实体间的系统分配</Text>
+        </Box>
+      </Box>
+      <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 24, height: 96, borderBottom: '1px solid #D6E0DB' }}>
+        <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W7', fontSize: 40, fontWeight: 'bold', color: '#1F6E4E', width: 80 }}>03</Text>
+        <Box style={{ flex: 1 }}>
+          <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W7', fontSize: 27, color: '#1A2420', marginBottom: 6 }}>组织特异表达梯度</Text>
+          <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W3', fontSize: 19, color: '#6B7C74' }}>组织轴成立、核相是伪变量；BGC 的组织偏好</Text>
+        </Box>
+      </Box>
+      <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 24, height: 96, borderBottom: '1px solid #D6E0DB' }}>
+        <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W7', fontSize: 40, fontWeight: 'bold', color: '#1F6E4E', width: 80 }}>04</Text>
+        <Box style={{ flex: 1 }}>
+          <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W7', fontSize: 27, color: '#1A2420', marginBottom: 6 }}>调控网络与机制</Text>
+          <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W3', fontSize: 19, color: '#6B7C74' }}>模块-性状关联、跨组学收敛与碳通量重分配</Text>
+        </Box>
+      </Box>
+      <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 24, height: 96 }}>
+        <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W7', fontSize: 40, fontWeight: 'bold', color: '#1F6E4E', width: 80 }}>05</Text>
+        <Box style={{ flex: 1 }}>
+          <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W7', fontSize: 27, color: '#1A2420', marginBottom: 6 }}>结论与展望</Text>
+          <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W3', fontSize: 19, color: '#6B7C74' }}>观察到什么、什么是预测、下一步判别实验</Text>
+        </Box>
+      </Box>
+    </Box>
+  </Box>
+</Slide>

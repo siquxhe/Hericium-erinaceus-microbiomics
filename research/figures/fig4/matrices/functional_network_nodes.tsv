@@ -1,0 +1,32 @@
+gene_id	symbol	pathway	log2FC_HEC_HEA	padj
+A4292	ERG1	ergosterol/sterol	0.2750	0.3999
+A7080	ERG4	ergosterol/sterol	-0.9097	0.0000
+A4079	ERG5	ergosterol/sterol	0.4289	0.0089
+A7556	ERG5	ergosterol/sterol	-0.4829	0.0000
+A9234	ERG5	ergosterol/sterol	0.3373	0.0000
+A0476	ERG6	ergosterol/sterol	-0.4435	0.0000
+A7005	ERG11	ergosterol/sterol	0.1708	0.3832
+A9236	ERG11	ergosterol/sterol	0.4562	0.0000
+A9555	ERG11	ergosterol/sterol	-0.2157	0.0000
+A0392	ERG24	ergosterol/sterol	0.6193	0.0000
+A5480	ERG24	ergosterol/sterol	-0.1639	0.0442
+A7155	ERG24	ergosterol/sterol	-0.3260	0.0024
+A7694	HMG2	ergosterol/sterol	-0.0266	0.8315
+A1136	PDC1	carbohydrate metabolism	1.4116	0.0000
+A5260	PCK1	carbohydrate metabolism	0.4060	0.0000
+A8906	PGK1	carbohydrate metabolism	0.2179	0.0001
+A8525	ADH1	carbohydrate metabolism	0.2221	0.0146
+A2898	ADH2	carbohydrate metabolism	-0.4483	0.0000
+A3580	ADH3	carbohydrate metabolism	0.3970	0.0000
+A9274	ADH3	carbohydrate metabolism	1.5878	0.0000
+A9730	TPS2	carbohydrate metabolism	1.0658	0.0000
+A0648	GAL10	carbohydrate metabolism	0.1855	0.3648
+A6180	GAL10	carbohydrate metabolism	-0.0235	0.5682
+A0180	HXT13	carbohydrate metabolism	-0.0363	0.8990
+A6232	MAE1	carbohydrate metabolism	1.1500	0.0000
+A0224	RAS1	RAS-cAMP-PKA	0.0928	0.1969
+A0160	CDC55	RAS-cAMP-PKA	-0.4164	0.0001
+A1697	TPK2	RAS-cAMP-PKA	0.0752	0.2219
+A0338	ACC1	acetyl-CoA/fatty acid	-0.1599	0.3035
+A1345	ACS2	acetyl-CoA/fatty acid	-0.9482	0.0000
+A7314	POX1	acetyl-CoA/fatty acid	-0.7943	0.0000

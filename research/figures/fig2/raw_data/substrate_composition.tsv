@@ -1,0 +1,5 @@
+﻿tissue	structure_polysaccharide	storage_polysaccharide	protein	key_secondary_metabolite	evidence_level	source
+Fruiting body	high (chitin, beta-1,3/1,6-glucan)	low	medium	hericenones (FB-enriched); PKS cluster up-regulated	A	Chen 2017 PMID 28860534; Tissue 2025 PMC11969743
+Deep-culture mycelium	present, varies with medium	high (glycogen-like alpha-glucan)	high	erinacines; terpenoid clusters up-regulated	A	Chen 2017 PMID 28860534; Liu 2024 PMID 38890878
+Grain-substrate mycelium	diluted by grain starch	very high (mostly from grain)	medium-high	depends on strain and grain	B	verification report section 5.3 (qualitative only)
+# NOTE: Only qualitative directions are plotted. Quantitative polysaccharide percentages in the source dialogue were flagged "not individually verified" (report section 3.1) and are deliberately EXCLUDED from the figure (GR4 zero-fabrication).

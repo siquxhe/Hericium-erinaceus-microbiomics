@@ -1,0 +1,12 @@
+# WorkBuddy internal
+.workbuddy/
+.git_push_tmp/
+.pdf_tmp/
+
+# Build intermediates
+.docx_build/
+*.pyc
+__pycache__/
+
+# Temp / editor files
+*.miora

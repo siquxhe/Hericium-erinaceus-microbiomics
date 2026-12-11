@@ -1,0 +1,8 @@
+﻿hypothesis	tissue	regulation_mode	evidence	source	evidence_level
+H1 substrate allocation	Fruiting body	constitutive (structural polymers)	chitin/beta-glucan high; PKS cluster up-regulated	PMID 28860534; PMC11969743	A
+H1 substrate allocation	Mycelium	constitutive (storage polymers)	alpha-glucan/glycogen high; terpenoid clusters up-regulated	PMID 28860534	A
+H2 defense induction	Mycelium	inducible	eri cluster induced by SA (+62.21%) and ergosterol (+146.70%) at 20 d	PMID 42632391	A (reported; underlying data not public)
+H2 defense induction	Mycelium	inducible	heat/UV stress protects spores via fumihopaside A (BGC-driven antistress)	PMID 30977375 SI (Ma 2019)	A (SI method section)
+H2 global regulation	Mycelium	inducible	LaeA deletion abolishes antibacterial activity and alters bacterial community assembly	PMID 37162223	A
+H3 ecological defense	Mycelium/FB	constitutive	nontoxic pigment aurofusarin deters springtails/woodlice/mealworms	PMID 31072904 (Nat Commun 2019)	A
+# NOTE: ODT 2x2 matrix (tissue x regulation mode). Evidence levels: A = verified in peer-reviewed full text in library F55716AB; no fabricated strength scores.

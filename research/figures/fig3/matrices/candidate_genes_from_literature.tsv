@@ -1,0 +1,44 @@
+gene_id	category	function	scaffold	MK_fpkm	DK_fpkm	FB_fpkm	log2_MK_FB	tissue_bias	source
+Her1A6314	Terpenoid_backbone	3-hydroxy-3-methylglutaryl-coenzyme A reductase	Scaffold45	65.97	37.93	43.62	-0.23	neutral	Chen2017_Table2-5
+Her1A4929	Terpenoid_backbone	Acetyl-CoA acetyltransferase B	Scaffold32	676.1	585.28	2723.9	-2.84	fruiting_body	Chen2017_Table2-5
+Her1A4058	Terpenoid_backbone	Farnesyl pyrophosphate synthase	Scaffold27	91.67	52.39	39.92	0.37	neutral	Chen2017_Table2-5
+Her1A4642	Terpenoid_backbone	Farnesyl pyrophosphate synthase	Scaffold30	115.22	145.2	17.63	1.88	mycelium	Chen2017_Table2-5
+Her1A5912	Terpenoid_backbone	Geranylgeranyl pyrophosphate synthase	Scaffold40	13.03	6.18	11.17	-0.61	neutral	Chen2017_Table2-5
+Her1A0600	Terpenoid_backbone	Phosphomevalonate kinase	Scaffold11	76.96	77.17	94.49	-1.13	fruiting_body	Chen2017_Table2-5
+Her1A3732	Terpenoid_backbone	Diphosphomevalonate decarboxylase	Scaffold25	122.35	135.63	239.18	-1.79	fruiting_body	Chen2017_Table2-5
+Her1A7568	Terpenoid_backbone	Hydroxymethylglutaryl-CoA synthase	Scaffold5	333.06	115.28	146.04	0.36	neutral	Chen2017_Table2-5
+Her1A0334	Terpenoid_backbone	Hydroxymethylglutaryl-CoA synthase	Scaffold10	24.21	12.72	5.76	1.24	mycelium	Chen2017_Table2-5
+Her1A2461	Terpenoid_backbone	Isopentenyl-diphosphate delta-isomerase	Scaffold1	128.05	136.27	127	-0.82	neutral	Chen2017_Table2-5
+Her1A6774	Terpenoid_backbone	Probable hexaprenyl pyrophosphate synthase	Scaffold4	25.63	16.69	26.69	-0.89	neutral	Chen2017_Table2-5
+Her1A2677	Terpenoid_backbone	Dehydrodolichyl diphosphate synthase	Scaffold1	123.05	73.59	9.95	2.8	mycelium	Chen2017_Table2-5
+Her1A5907	Diterpenoid	Pyranose dehydrogenase	Scaffold40	8.03	3.85	7.71	-0.77	neutral	Chen2017_Table2-5
+Her1A5908	Diterpenoid	Cytochrome P450 64	Scaffold40	24.94	14.55	210.6	-3.91	fruiting_body	Chen2017_Table2-5
+Her1A5909	Diterpenoid	NAD-P-binding protein	Scaffold40	205.85	91.94	117.41	-0.02	neutral	Chen2017_Table2-5
+Her1A5910	Diterpenoid	Cytochrome P450 64	Scaffold40	20.45	6.2	103.93	-3.17	fruiting_body	Chen2017_Table2-5
+Her1A5911	Diterpenoid	Multidrug resistance protein	Scaffold40	358.57	82.34	205.96	-0.03	neutral	Chen2017_Table2-5
+Her1A5912	Diterpenoid	Geranylgeranyl pyrophosphate synthase	Scaffold40	13.03	6.18	11.17	-0.61	neutral	Chen2017_Table2-5
+Her1A5913	Diterpenoid	Digerylgeranylglyceryl phosphate synthase	Scaffold40	6.36	4.06	6.65	-0.9	neutral	Chen2017_Table2-5
+Her1A5914	Diterpenoid	Digerylgeranylglyceryl phosphate synthase	Scaffold40	28.99	14.84	14.85	0.14	neutral	Chen2017_Table2-5
+Her1A5915	Diterpenoid	L-2,3-butanediol dehydrogenase	Scaffold40	96.76	15.21	7.48	2.87	mycelium	Chen2017_Table2-5
+Her1A5916	Diterpenoid	Cytochrome p450	Scaffold40	50.36	19.04	20.92	0.44	neutral	Chen2017_Table2-5
+Her1A5917	Diterpenoid	UDP-glycosyltransferase/glycogen phosphorylase	Scaffold40	29.09	8.59	21.26	-0.38	neutral	Chen2017_Table2-5
+Her1A9103	Sesquiterpenoid	Linoleate 10R-lipoxygenase	Scaffold7	9.22	3.09	0.97	2.41	mycelium	Chen2017_Table2-5
+Her1A9064	Sesquiterpenoid	Linoleate 10R-lipoxygenase	Scaffold7	10.88	5.8	1.3	2.23	mycelium	Chen2017_Table2-5
+Her1A2936	Sesquiterpenoid	Linoleate 10R-lipoxygenase	Scaffold20	4.89	2.89	5.84	-1.09	fruiting_body	Chen2017_Table2-5
+Her1A2852	Sesquiterpenoid	Alpha-muurolene synthase	Scaffold20	11.46	10.55	2.99	1.1	mycelium	Chen2017_Table2-5
+Her1A9444	Sesquiterpenoid	Alpha-muurolene synthase	Scaffold8	1.67	2	3.69	-1.97	fruiting_body	Chen2017_Table2-5
+Her1A4000	Sesquiterpenoid	Trichodiene synthase	Scaffold27	0.53	0.24	0.34	-0.19	neutral	Chen2017_Table2-5
+Her1A3999	Sesquiterpenoid	Trichodiene synthase	Scaffold27	0.77	0.41	0.27	0.68	neutral	Chen2017_Table2-5
+Her1A2021	Polyketide_cluster	L-2,4-diaminobutyrate decarboxylase	Scaffold18	36.98	31.48	64.1	-1.63	fruiting_body	Chen2017_Table2-5
+Her1A2022	Polyketide_cluster	GTPase-activating protein	Scaffold18	123.44	214.13	83.61	-0.27	neutral	Chen2017_Table2-5
+Her1A2023	Polyketide_cluster	Hypothetical protein	Scaffold18	91.84	69.19	42.92	0.26	neutral	Chen2017_Table2-5
+Her1A2024	Polyketide_cluster	Maintenance of ploidy protein	Scaffold18	87.16	102.66	81.08	-0.73	neutral	Chen2017_Table2-5
+Her1A2025	Polyketide_cluster	Zinc finger protein klf1	Scaffold18	46.9	28.65	62.27	-1.24	fruiting_body	Chen2017_Table2-5
+Her1A2026	Polyketide_cluster	acetyl-CoA synthetase-like protein NRPS-like enzyme	Scaffold18	55.97	37.7	62.26	-0.98	neutral	Chen2017_Table2-5
+Her1A2027	Polyketide_cluster	Hypothetical protein	Scaffold18	164.47	103.08	82.82	0.17	neutral	Chen2017_Table2-5
+Her1A2028	Polyketide_cluster	Polyketide synthase	Scaffold18	101.96	74.44	346.98	-2.6	fruiting_body	Chen2017_Table2-5
+Her1A2029	Polyketide_cluster	MFS general substrate transporter	Scaffold18	226.78	97.95	52.32	1.29	mycelium	Chen2017_Table2-5
+Her1A2030	Polyketide_cluster	N-acyl homoserine lactonase	Scaffold18	6.81	11.46	13.28	-1.8	fruiting_body	Chen2017_Table2-5
+Her1A2031	Polyketide_cluster	NAD(P)-binding protein	Scaffold18	4535.94	2071.28	663.37	1.95	mycelium	Chen2017_Table2-5
+Her1A2032	Polyketide_cluster	Phenol 2-monooxygenase	Scaffold18	95.87	75.7	111.2	-1.05	fruiting_body	Chen2017_Table2-5
+Her1A2033	Polyketide_cluster	L-aminoadipate-semialdehyde dehydrogenase	Scaffold18	48.49	21.85	15.73	0.8	neutral	Chen2017_Table2-5

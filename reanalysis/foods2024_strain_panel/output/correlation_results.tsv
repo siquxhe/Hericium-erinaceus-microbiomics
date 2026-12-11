@@ -1,0 +1,11 @@
+pair	group	n	pearson_r	pearson_p_perm	spearman_rho	spearman_p_perm
+growth_rate ~ content	all_17	17	-0.24	0.38086	0.167	0.51737
+growth_rate ~ content	erinaceus_only_15	15	-0.33	0.22822	-0.013	0.96637
+biomass ~ content	all_17	17	-0.145	0.57292	-0.123	0.63876
+biomass ~ content	erinaceus_only_15	15	-0.11	0.73159	-0.025	0.93388
+growth_rate ~ yield	all_17	17	-0.245	0.38363	0.183	0.47825
+growth_rate ~ yield	erinaceus_only_15	15	-0.334	0.23674	0.066	0.81491
+biomass ~ yield	all_17	17	-0.112	0.66271	0.12	0.64761
+biomass ~ yield	erinaceus_only_15	15	-0.072	0.83676	0.125	0.6558
+content ~ yield	all_17	17	0.997	0.0	0.943	0.0
+content ~ yield	erinaceus_only_15	15	0.996	0.0	0.975	0.0

@@ -1,0 +1,25 @@
+﻿# Chen et al. 2017, Scientific Reports 7:10151, DOI 10.1038/s41598-017-10376-0
+# Figure 1a Pearson correlation matrix — transcribed from high-res image (scale 6.0), symmetric, zero fabrication.
+# COLUMN order (left->right) = MK1 MK2 MK3 FB1 FB2 FB3 DK1 DK2 DK3
+# ROW order (top->bottom, as printed) = DK3 DK2 DK1 FB3 FB2 FB1 MK3 MK2 MK1
+# value(row_i, col_j) = Pearson r. Matrix is symmetric by construction.
+section	row	MK1	MK2	MK3	FB1	FB2	FB3	DK1	DK2	DK3
+corr	DK3	0.913	0.909	0.914	0.592	0.590	0.592	0.971	0.979	1.000
+corr	DK2	0.919	0.911	0.921	0.605	0.603	0.606	0.986	1.000	0.979
+corr	DK1	0.924	0.912	0.929	0.601	0.600	0.602	1.000	0.986	0.971
+corr	FB3	0.571	0.566	0.565	0.991	0.980	1.000	0.602	0.606	0.592
+corr	FB2	0.565	0.558	0.560	0.991	1.000	0.980	0.600	0.603	0.590
+corr	FB1	0.570	0.564	0.563	1.000	0.991	0.991	0.601	0.605	0.592
+corr	MK3	0.995	0.986	1.000	0.563	0.560	0.565	0.929	0.921	0.914
+corr	MK2	0.995	1.000	0.986	0.564	0.558	0.566	0.912	0.911	0.909
+corr	MK1	1.000	0.995	0.995	0.570	0.565	0.571	0.924	0.919	0.913
+# Figure 1b Venn diagram counts (transcribed from image)
+section	set	count
+venn	MK_only	114
+venn	DK_only	56
+venn	FB_only	70
+venn	MK_and_DK_only	1932
+venn	MK_and_FB_only	20
+venn	DK_and_FB_only	25
+venn	all_three	7494
+venn	total_expressed	9711

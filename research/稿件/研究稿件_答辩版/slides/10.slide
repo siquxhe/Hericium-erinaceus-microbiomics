@@ -1,0 +1,30 @@
+<Slide style={{ backgroundColor: '#FFFFFF', padding: '0px' }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: '1280px', height: '18px', background: '#1F6E4E' }} />
+  <Box style={{ position: 'absolute', top: '76px', left: '72px', width: '1136px', height: '540px', flexDirection: 'column' }}>
+    <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W7', fontSize: 44, fontWeight: 'bold', color: '#124B36', marginBottom: 32 }}>结论与展望</Text>
+    <Box style={{ flexDirection: 'row', gap: 20, height: 190 }}>
+      <Box style={{ flex: 1, background: '#F7FAF8', border: '1px solid #D6E0DB', borderRadius: 10, padding: '20px', flexDirection: 'column' }}>
+        <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W7', fontSize: 22, color: '#1F6E4E', fontWeight: 'bold', marginBottom: 12 }}>01 组织轴有效</Text>
+        <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W3', fontSize: 19, color: '#1A2420', lineHeight: 1.55 }}>MK/DK 近同一转录组、FB 明显分化；实验设计聚焦菌丝体 vs 子实体，不必区分核相。</Text>
+      </Box>
+      <Box style={{ flex: 1, background: '#F7FAF8', border: '1px solid #D6E0DB', borderRadius: 10, padding: '20px', flexDirection: 'column' }}>
+        <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W7', fontSize: 22, color: '#1F6E4E', fontWeight: 'bold', marginBottom: 12 }}>02 差异是量的</Text>
+        <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W3', fontSize: 19, color: '#1A2420', lineHeight: 1.55 }}>77% 基因三组织共有，组织分工靠 BGC 的选择性表达而非基因有无，支持诱导防御模型。</Text>
+      </Box>
+      <Box style={{ flex: 1, background: '#F7FAF8', border: '1px solid #D6E0DB', borderRadius: 10, padding: '20px', flexDirection: 'column' }}>
+        <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W7', fontSize: 22, color: '#1F6E4E', fontWeight: 'bold', marginBottom: 12 }}>03 碳通量权衡</Text>
+        <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W3', fontSize: 19, color: '#1A2420', lineHeight: 1.55 }}>糖代谢↑、甾醇↓随多糖产量共变；数据驱动选定，独立复现原文结论。</Text>
+      </Box>
+    </Box>
+    <Box style={{ height: 96, marginTop: 24, background: '#E9F3EE', borderRadius: 10, padding: '18px 24px', justifyContent: 'center', borderLeft: '5px solid #D9534F' }}>
+      <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W7', fontSize: 24, color: '#124B36', fontWeight: 'bold' }}>边界：多糖高产 ≠ 防御强；GGPP 共享前体上的权衡是待检验预测，不是结论。</Text>
+    </Box>
+    <Box style={{ height: 120, marginTop: 20, flexDirection: 'column', justifyContent: 'center' }}>
+      <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W7', fontSize: 22, color: '#1F6E4E', fontWeight: 'bold', marginBottom: 10 }}>下一步：T1–T4 判别实验 + 湿实验 MPU</Text>
+      <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W3', fontSize: 18, color: '#4A5A54' }}>自然变异相关 → SA/ERG 诱导 → erA QTL 共定位 → 拮抗挑战 × LC-MS，任一证伪即修正 P2。</Text>
+    </Box>
+  </Box>
+  <Box style={{ position: 'absolute', bottom: '44px', left: '72px' }}>
+    <Text style={{ fontFamily: 'Arial', eaFontFamily: '腾讯体 W3', fontSize: 16, color: '#6B7C74' }}>感谢聆听 · 欢迎讨论</Text>
+  </Box>
+</Slide>

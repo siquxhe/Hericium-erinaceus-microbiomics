@@ -1,0 +1,18 @@
+PDF (10):
+  Chen2017_SciRep.pdf                      5720 KB   7866 words
+  CRISPR_edible_fungi_review.pdf            688 KB   8659 words
+  Gong2020_FrontMicro.pdf                  3104 KB   8593 words
+  Gonzalez2026_JTranslSci_RCT.pdf           529 KB   7728 words
+  Kunzler2018_PLoS_fungal_defense.pdf      1056 KB   5534 words
+  Liu2024_Foods.pdf                        1313 KB   7127 words
+  MV2026_preprint.pdf                      2594 KB   9683 words
+  NatComm2019_aurofusarin.pdf              1660 KB  12005 words
+  Uehling2017_PLoS_fungal_immune.pdf        974 KB   3608 words
+  Xie2021_Nutrients.pdf                    1856 KB   7318 words
+XML (6):
+  EdibleFungi_gut_review.xml                 20 KB
+  Hericenone_review.xml                     358 KB
+  Khatib2025.xml                             20 KB
+  Premnath2018_BMC.xml                      215 KB
+  Shen2015_FBBB.xml                         151 KB
+  Tissue2025.xml                            132 KB

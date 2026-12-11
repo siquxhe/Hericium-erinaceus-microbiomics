@@ -1,0 +1,11 @@
+{
+  "n_genes_total": 11267,
+  "n_expressed": 9150,
+  "n_modules": 8,
+  "n_de_significant": 60,
+  "n_annotated": 251,
+  "n_network_nodes": 31,
+  "n_protein_measured": 220,
+  "top_module": "M1",
+  "top_module_r": 0.966917687050034
+}
