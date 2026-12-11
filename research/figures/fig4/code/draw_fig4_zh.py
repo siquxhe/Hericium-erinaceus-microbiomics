@@ -55,34 +55,46 @@ axA.text(0.5, -0.16, "* 置换检验 p<0.05（2000 次）", transform=axA.transA
 # ===== Panel B: functional co-expression network =====
 axB = fig.add_subplot(gs[0,1]); axB.axis("off")
 axB.set_title("B  功能共表达网络", fontsize=10.5, loc="left", weight="bold")
-# circular layout grouped by pathway
-paths = list(PW_COLOR.keys())
+# ===== Panel B: functional co-expression network (row layout, no label overlap) =====
+axB = fig.add_subplot(gs[0,1]); axB.set_xlim(-1.05, 6); axB.set_ylim(0, 5.0); axB.axis("off")
+axB.set_title("B  功能共表达网络", fontsize=10.5, loc="left", weight="bold")
+# four pathways as four horizontal rows; nodes evenly spaced along x
+row_y = {"carbohydrate metabolism": 3.95, "ergosterol/sterol": 2.75,
+         "RAS-cAMP-PKA": 1.55, "acetyl-CoA/fatty acid": 0.45}
 pos = {}
-for pw in paths:
+for pw, y in row_y.items():
     nodes = net[net.pathway == pw].reset_index(drop=True)
-    base = paths.index(pw) * (2*np.pi/4) + 0.18
-    span = 0.85
+    m = len(nodes)
     for i, r in nodes.iterrows():
-        ang = base + (i / max(1, len(nodes)-1)) * span if len(nodes)>1 else base
-        rad = 1.0 - 0.12 * paths.index(pw)
-        pos[r.gene_id] = (rad*np.cos(ang), rad*np.sin(ang))
-# edges
+        x = 0.95 + (4.7 * i / max(1, m - 1)) if m > 1 else 3.0
+        pos[r.gene_id] = (x, y)
+# edges within pathway: arcs above/below row to avoid covering nodes
 for _, e in ed.iterrows():
     if e.source in pos and e.target in pos:
         x1, y1 = pos[e.source]; x2, y2 = pos[e.target]
-        alpha = 0.05 + 0.25 * abs(e.r)
-        axB.plot([x1,x2],[y1,y2], color=PW_COLOR.get(e.pathway, C_GREY), lw=0.5, alpha=alpha, zorder=1)
-# nodes
+        bend = 0.10 if (int(e.source[1:]) % 2 == 0) else -0.10
+        axB.annotate("", xy=(x2, y2), xytext=(x1, y1),
+                     arrowprops=dict(arrowstyle="-", color=PW_COLOR.get(e.pathway, C_GREY),
+                                     lw=0.5, alpha=0.06 + 0.18*abs(e.r),
+                                     connectionstyle=f"arc3,rad={bend}"))
+# duplicate symbols disambiguated by gene ID suffix
+sym_count = net.symbol.value_counts().to_dict()
 for _, r in net.iterrows():
     x, y = pos[r.gene_id]
     sig = r.padj < 0.05
-    size = 55 if sig else 25
-    axB.scatter([x],[y], s=size, c=PW_COLOR[r.pathway], edgecolor="white", lw=0.6, zorder=3)
-    axB.text(x*1.16, y*1.16, r.symbol, fontsize=6.3, ha="center", va="center", zorder=4)
-# pathway legend
-handles = [Line2D([0],[0], marker="o", color="w", markerfacecolor=c, markersize=8, label=p) for p,c in PW_COLOR.items()]
-axB.legend(handles=handles, loc="lower center", ncol=2, frameon=False, fontsize=7, bbox_to_anchor=(0.5,-0.08))
-axB.set_xlim(-1.45,1.45); axB.set_ylim(-1.35,1.35)
+    axB.scatter([x], [y], s=(52 if sig else 26), c=PW_COLOR[r.pathway],
+                edgecolor="white", lw=0.6, zorder=3)
+    label = r.symbol if sym_count[r.symbol] == 1 else f"{r.symbol}-{r.gene_id[-3:]}"
+    axB.text(x, y + 0.16, label, fontsize=6.0, ha="right", va="bottom",
+             rotation=45, rotation_mode="anchor", color="#222", zorder=4)
+# row labels at left margin
+for pw, y in row_y.items():
+    short_pw = {"carbohydrate metabolism":"Carbohydrate", "ergosterol/sterol":"Ergosterol",
+                "RAS-cAMP-PKA":"RAS/cAMP", "acetyl-CoA/fatty acid":"Acetyl-CoA"}[pw]
+    axB.text(-1.0, y + 0.32, short_pw, fontsize=7.5, color=PW_COLOR[pw],
+             weight="bold", ha="left", va="center")
+axB.text(2.5, 4.75, "Solid edges: Spearman |r| -- line alpha scales with |r|",
+         fontsize=6.3, color=C_GREY, ha="center")
 
 # ===== Panel C: mechanism ranking =====
 axC = fig.add_subplot(gs[0,2])

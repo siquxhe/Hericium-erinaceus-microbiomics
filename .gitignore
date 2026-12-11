@@ -10,3 +10,6 @@ __pycache__/
 
 # Editor temp files
 *.miora
+.cache/
+.slidep/
+write-progress.jsonl
