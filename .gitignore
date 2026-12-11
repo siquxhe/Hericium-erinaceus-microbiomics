@@ -1,4 +1,4 @@
-# WorkBuddy internal
+# WorkBuddy / local-only
 .workbuddy/
 .git_push_tmp/
 .pdf_tmp/
@@ -8,5 +8,5 @@
 *.pyc
 __pycache__/
 
-# Temp / editor files
+# Editor temp files
 *.miora
